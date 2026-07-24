@@ -23,6 +23,16 @@ export default function Projects({ isDark }) {
       github:
         'https://github.com/dzpromark056/AWS-ARCHITECT-SIMULATOR',
     },
+    {
+      title: 'AI Model Simulator',
+      description:
+        'A hands-on AWS AI Model  simulator that allows users to build, configure, and visualize how AI model Works.',
+      tech: ['React', 'TypeScript', 'AWS SDK'],
+      image: '☁️',
+      demo: 'https://ai-model-simulator.vercel.app',
+      github:
+        'https://ai-model-simulator-git-main-jhon-mark-vergaras-projects.vercel.app',
+    },
   ];
 
   return (
