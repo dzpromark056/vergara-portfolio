@@ -9,7 +9,7 @@ export default function Projects({ isDark }) {
       description:
         'An interactive platform to learn Data Structures & Algorithms with animated visualizations and step-by-step explanations.',
       tech: ['React', 'TypeScript', 'Tailwind CSS'],
-      image: '📊',
+      image: '/project-image/DSA-Learn.png',
       demo: 'https://dsa-learn-seven.vercel.app',
       github: 'https://dsa-learn-seven.vercel.app',
     },
@@ -18,21 +18,29 @@ export default function Projects({ isDark }) {
       description:
         'A hands-on AWS learning simulator that allows users to build, configure, and visualize cloud architectures.',
       tech: ['React', 'TypeScript', 'AWS SDK'],
-      image: '☁️',
+      image: '/project-image/AWS-Virtual.png',
       demo: 'https://aws-architect-simulator.vercel.app',
       github:
         'https://github.com/dzpromark056/AWS-ARCHITECT-SIMULATOR',
     },
-    {
+   {
       title: 'AI Model Simulator',
       description:
-        'A hands-on AWS AI Model  simulator that allows users to build, configure, and visualize how AI model Works.',
-      tech: ['React', 'TypeScript', 'AWS SDK'],
-      image: '☁️',
+        'An interactive AWS Cloud Architecture Simulator with a 3D animated canvas for designing, validating, and visualizing cloud infrastructure. Features real-time connection validation against AWS best practices, animated data-flow edges, drag-and-drop service nodes, and a full undo/redo history system.',
+      tech: ['React', 'JavaScript', 'SVG Animation', 'CSS 3D Transforms', 'Vite'],
+      image: '/project-image/AI-Model.png',
       demo: 'https://ai-model-simulator.vercel.app',
       github:
         'https://ai-model-simulator-git-main-jhon-mark-vergaras-projects.vercel.app',
-    },
+    },{
+      title: 'NovaSwap',
+      description:
+        'A decentralized exchange (DEX) with a custom constant-product AMM — swap tokens, provide liquidity, and track pool analytics, all running on live smart contracts on Ethereum Sepolia testnet.',
+      tech: ['React', 'Solidity', 'Ethers.js', 'Hardhat', 'Tailwind CSS'],
+      image: '/project-image/NovaSwap.png',
+      demo: 'https://nova-swap-phi.vercel.app',
+      github: 'nova-swap-git-main-jhon-mark-vergaras-projects.vercel.app',
+},
   ];
 
   return (
@@ -65,15 +73,25 @@ export default function Projects({ isDark }) {
               } backdrop-blur-sm hover:border-purple-400/60 transition-all duration-300 hover:shadow-xl hover:shadow-purple-500/20 hover:-translate-y-2 group`}
             >
               {/* Project Image */}
-              <div
-                className={`h-48 flex items-center justify-center text-8xl ${
-                  isDark
-                    ? 'bg-gradient-to-br from-slate-700/50 to-slate-900/50 border-b-2 border-purple-500/20'
-                    : 'bg-gradient-to-br from-slate-200/50 to-slate-300/50'
-                } group-hover:scale-105 transition-all duration-300`}
-              >
-                {project.image}
-              </div>
+            
+                    <div
+                      className={`h-48 flex items-center justify-center overflow-hidden ${
+                        isDark
+                          ? 'bg-gradient-to-br from-slate-700/50 to-slate-900/50 border-b-2 border-purple-500/20'
+                          : 'bg-gradient-to-br from-slate-200/50 to-slate-300/50'
+                      }`}>
+                      {project.image.startsWith('/') ? (
+                        <img
+                          src={project.image}
+                          alt={`${project.title} preview`}
+                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                        />
+                      ) : (
+                        <span className="text-8xl group-hover:scale-105 transition-transform duration-300">
+                          {project.image}
+                        </span>
+                      )}
+                    </div>
 
               {/* Content */}
               <div className="p-8">
