@@ -16,10 +16,10 @@ export default function Contact({ isDark }) {
 
             <div className="grid md:grid-cols-3 gap-6 pt-4">
               <a href="mailto:jhonmarkvergara@gmail.com" className={`flex items-center gap-4 p-4 rounded-lg ${isDark ? 'bg-slate-800/50 border border-purple-500/30 hover:border-amber-400/60 hover:bg-slate-700/60' : 'bg-white/50 border border-slate-300'} transition-all group`}>
-                <div className="text-2xl group-hover:scale-110 transition-transform">📧</div>
-                <div>
+                <div className="text-1xl group-hover:scale-110 transition-transform">📧</div>
+                <div className='overflow-hidden'>
                   <p className={`text-sm ${isDark ? 'text-slate-400' : 'text-slate-600'}`}>Email</p>
-                  <p className="font-semibold hover:text-purple-400 transition-colors truncate">jhonmarkvergara@gmail.com</p>
+                  <p className="text-sm font-semibold hover:text-purple-400 transition-colors truncate">vergarajhonmark99@gmail.com</p>
                 </div>
               </a>
 
