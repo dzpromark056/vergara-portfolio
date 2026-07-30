@@ -40,7 +40,15 @@ export default function Projects({ isDark }) {
       image: '/project-image/NovaSwap.png',
       demo: 'https://nova-swap-phi.vercel.app',
       github: 'nova-swap-git-main-jhon-mark-vergaras-projects.vercel.app',
-},
+    },{
+      title: 'Network Simulator',
+      description:
+        'An interactive network simulation platform that visualizes how devices communicate across a network. Build custom topologies, configure routers, switches, and hosts, simulate packet transmission, and analyze routing behavior to better understand networking concepts and protocols.',
+      tech: ['React', 'JavaScript', 'Tailwind CSS', 'React Flow', 'Framer Motion'],
+      image: '/project-image/network-simulator.png',
+      demo: 'https://networ-simulator.vercel.app',
+      github: 'https://main-git-main-jhon-mark-vergaras-projects.vercel.app',
+    },
   ];
 
   return (
