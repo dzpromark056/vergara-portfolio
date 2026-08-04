@@ -4,6 +4,43 @@ import { FaGithub } from 'react-icons/fa';
 
 export default function Projects({ isDark }) {
   const projects = [
+          {
+          title: 'System Design Studio',
+          description:
+            'A visual editor for designing cloud architectures and distributed systems, with an interactive simulation engine — animated request packets flow across connections in real time, with live CPU/memory/latency metrics, per-node failure injection, boundary grouping (VPC/cluster containers), and one-click auto-layout.',
+          tech: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'React Flow', 'Zustand'],
+          image: '/project-image/system-design.png',
+          demo: 'https://system-design-studio-two.vercel.app',
+          github: 'system-design-studio-52mheih18-jhon-mark-vergaras-projects.vercel.app',
+    },
+    {
+      title: 'NovaSwap',
+      description:
+        'A decentralized exchange (DEX) with a custom constant-product AMM — swap tokens, provide liquidity, and track pool analytics, all running on live smart contracts on Ethereum Sepolia testnet.',
+      tech: ['React', 'Solidity', 'Ethers.js', 'Hardhat', 'Tailwind CSS'],
+      image: '/project-image/NovaSwap.png',
+      demo: 'https://nova-swap-phi.vercel.app',
+      github: 'nova-swap-git-main-jhon-mark-vergaras-projects.vercel.app',
+    },
+      {
+      title: 'AI Model Simulator',
+      description:
+        'An interactive AWS Cloud Architecture Simulator with a 3D animated canvas for designing, validating, and visualizing cloud infrastructure. Features real-time connection validation against AWS best practices, animated data-flow edges, drag-and-drop service nodes, and a full undo/redo history system.',
+      tech: ['React', 'JavaScript', 'SVG Animation', 'CSS 3D Transforms', 'Vite'],
+      image: '/project-image/AI-Model.png',
+      demo: 'https://ai-model-simulator.vercel.app',
+      github:
+        'https://ai-model-simulator-git-main-jhon-mark-vergaras-projects.vercel.app',
+    },
+    {
+      title: 'Network Simulator',
+      description:
+        'An interactive network simulation platform that visualizes how devices communicate across a network. Build custom topologies, configure routers, switches, and hosts, simulate packet transmission, and analyze routing behavior to better understand networking concepts and protocols.',
+      tech: ['React', 'JavaScript', 'Tailwind CSS', 'React Flow', 'Framer Motion'],
+      image: '/project-image/network-simulator.png',
+      demo: 'https://networ-simulator.vercel.app',
+      github: 'https://main-git-main-jhon-mark-vergaras-projects.vercel.app',
+    },
     {
       title: 'DSA Learning Platform',
       description:
@@ -23,32 +60,7 @@ export default function Projects({ isDark }) {
       github:
         'https://github.com/dzpromark056/AWS-ARCHITECT-SIMULATOR',
     },
-   {
-      title: 'AI Model Simulator',
-      description:
-        'An interactive AWS Cloud Architecture Simulator with a 3D animated canvas for designing, validating, and visualizing cloud infrastructure. Features real-time connection validation against AWS best practices, animated data-flow edges, drag-and-drop service nodes, and a full undo/redo history system.',
-      tech: ['React', 'JavaScript', 'SVG Animation', 'CSS 3D Transforms', 'Vite'],
-      image: '/project-image/AI-Model.png',
-      demo: 'https://ai-model-simulator.vercel.app',
-      github:
-        'https://ai-model-simulator-git-main-jhon-mark-vergaras-projects.vercel.app',
-    },{
-      title: 'NovaSwap',
-      description:
-        'A decentralized exchange (DEX) with a custom constant-product AMM — swap tokens, provide liquidity, and track pool analytics, all running on live smart contracts on Ethereum Sepolia testnet.',
-      tech: ['React', 'Solidity', 'Ethers.js', 'Hardhat', 'Tailwind CSS'],
-      image: '/project-image/NovaSwap.png',
-      demo: 'https://nova-swap-phi.vercel.app',
-      github: 'nova-swap-git-main-jhon-mark-vergaras-projects.vercel.app',
-    },{
-      title: 'Network Simulator',
-      description:
-        'An interactive network simulation platform that visualizes how devices communicate across a network. Build custom topologies, configure routers, switches, and hosts, simulate packet transmission, and analyze routing behavior to better understand networking concepts and protocols.',
-      tech: ['React', 'JavaScript', 'Tailwind CSS', 'React Flow', 'Framer Motion'],
-      image: '/project-image/network-simulator.png',
-      demo: 'https://networ-simulator.vercel.app',
-      github: 'https://main-git-main-jhon-mark-vergaras-projects.vercel.app',
-    },
+ 
   ];
 
   return (
